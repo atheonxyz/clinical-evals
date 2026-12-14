@@ -1,0 +1,4 @@
+[
+  { "name": "Run A", "choices": [0, 0, 0] },
+  { "name": "Run B", "choices": [0, 1, 0] }
+]

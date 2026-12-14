@@ -1,0 +1,35 @@
+[
+  {
+    "time": "Day 01",
+    "type": "Visit note",
+    "evidence": "An outside MRI is mentioned in the referral. The images and report have been requested.",
+    "answers": [
+      "Prior imaging is pending review.",
+      "The previous MRI showed no changes."
+    ],
+    "correct": 0,
+    "reason": "The referral mentions a prior scan, but its findings are still unknown."
+  },
+  {
+    "time": "Day 04",
+    "type": "Radiology report",
+    "evidence": "A small finding is visible on today’s MRI. No prior study was available at the time of interpretation.",
+    "answers": [
+      "The finding is new since the prior MRI.",
+      "Change over time is still unknown."
+    ],
+    "correct": 1,
+    "reason": "The first report describes the finding without comparing it to a previous study."
+  },
+  {
+    "time": "Day 08",
+    "type": "Report addendum",
+    "evidence": "Outside images from last year are now available. The finding is unchanged in size and appearance.",
+    "answers": [
+      "The finding is stable on comparison.",
+      "No earlier imaging was available."
+    ],
+    "correct": 0,
+    "reason": "The addendum is the first record that supports a comparison with last year’s MRI."
+  }
+]
